@@ -80,8 +80,8 @@
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // clang-format off
     [0] = LAYOUT(
-        KC_1, KC_2, KC_3, KC_4,
-        KC_5, KC_6, KC_7, KC_8
+        KC_ENTER, _______, _______, _______,
+        KC_MEDIA_SELECT, KC_MPRV, KC_MNXT, KC_MEDIA_PLAY_PAUSE
     ),
     // clang-format on
 };
@@ -106,10 +106,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
     // clang-format off
     [0] = {
-        ENCODER_CCW_CW(KC_AUDIO_VOL_UP, KC_AUDIO_VOL_DOWN), // 1: volume
-        ENCODER_CCW_CW(MS_WHLU, MS_WHLD),                   // 2: scroll
-        ENCODER_CCW_CW(KC_AUDIO_VOL_UP, KC_AUDIO_VOL_DOWN), // 3: volume
-        ENCODER_CCW_CW(MS_WHLU, MS_WHLD),                   // 4: scroll
+        ENCODER_CCW_CW(KC_AUDIO_VOL_UP, KC_AUDIO_VOL_DOWN),
+        ENCODER_CCW_CW(KC_BRIGHTNESS_UP, KC_BRIGHTNESS_DOWN),
+        ENCODER_CCW_CW(KC_UP, KC_DOWN),
+        ENCODER_CCW_CW(_______ , _______),
     },
     // clang-format on
 };
